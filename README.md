@@ -49,6 +49,10 @@ gh api "repos/The-Canadian-Space/tcs-forum-watcher-attachments/contents/<full/pa
 # Re-upload via PUT (use --input for files larger than ARG_MAX)
 ```
 
+## Ownership
+
+The files here were posted to the TCS Discord by community members and belong to the people who posted them. This repo has no licence: The Canadian Space doesn't grant any rights to them. To reuse a file, ask the person who posted it.
+
 ## Related repos
 
 - [tcs-forum-watcher](https://github.com/The-Canadian-Space/tcs-forum-watcher) — the bot that reads from + writes to this repo
